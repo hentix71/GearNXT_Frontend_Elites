@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="gnx-bg" x1="10" y1="8" x2="38" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a84ff" />
+      <stop offset="1" stop-color="#0055c4" />
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#gnx-bg)" />
+  <g transform="translate(24 24)" fill="#fff">
+    <rect x="-1.35" y="-13.25" width="2.7" height="4.75" rx="0.6" />
+    <rect x="-1.35" y="-13.25" width="2.7" height="4.75" rx="0.6" transform="rotate(45)" />
+    <rect x="-1.35" y="-13.25" width="2.7" height="4.75" rx="0.6" transform="rotate(90)" />
+    <rect x="-1.35" y="-13.25" width="2.7" height="4.75" rx="0.6" transform="rotate(135)" />
+    <rect x="-1.35" y="-13.25" width="2.7" height="4.75" rx="0.6" transform="rotate(180)" />
+    <rect x="-1.35" y="-13.25" width="2.7" height="4.75" rx="0.6" transform="rotate(225)" />
+    <rect x="-1.35" y="-13.25" width="2.7" height="4.75" rx="0.6" transform="rotate(270)" />
+    <rect x="-1.35" y="-13.25" width="2.7" height="4.75" rx="0.6" transform="rotate(315)" />
+    <circle r="10.75" />
+  </g>
+  <circle cx="24" cy="24" r="7.15" fill="url(#gnx-bg)" />
+  <path fill="#fff" d="M21.2 18.4 27.8 24l-6.6 5.6v-3.1h-3.4v-5h3.4z" />
+</svg>
